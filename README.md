@@ -12,12 +12,12 @@
 
 <br /><br />
 
-<img height="195" src="./assets/stats.svg" alt="stats" />
-<img height="195" src="./assets/langs.svg" alt="langs" />
+<img height="195" src="./assets/card-stats.svg" alt="stats" />
+<img height="195" src="./assets/card-langs.svg" alt="langs" />
 
 <br />
 
-<img height="195" src="./assets/streak.svg" alt="streak" />
+<img height="195" src="./assets/card-streak.svg" alt="streak" />
 
 </div>
 
