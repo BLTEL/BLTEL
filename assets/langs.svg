@@ -1,0 +1,55 @@
+<svg width="340" height="195" viewBox="0 0 340 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t">
+  <title id="t">Most Used Languages</title>
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #bd5b3c; }
+    .lang  { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; }
+    @media (prefers-color-scheme: light) { .lang { fill: #434d58; } }
+    @keyframes slide { from { width: 0 } }
+    .bar { animation: slide 1.2s forwards ease-in-out; }
+    @keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+    .row { opacity: 0; animation: fade .5s forwards ease-in-out }
+    .d1{animation-delay:.2s} .d2{animation-delay:.3s} .d3{animation-delay:.4s}
+    .d4{animation-delay:.5s} .d5{animation-delay:.6s} .d6{animation-delay:.7s} .d7{animation-delay:.8s}
+  </style>
+
+  <text x="25" y="32" class="title">Most Used Languages</text>
+
+  <g transform="translate(25, 50)">
+    <mask id="m"><rect x="0" y="0" width="290" height="9" fill="white" rx="5"/></mask>
+    <g mask="url(#m)">
+      <rect class="bar" x="0"      y="0" width="203.9" height="9" fill="#00ADD8"/>
+      <rect class="bar" x="203.9"  y="0" width="32.4"  height="9" fill="#3178c6"/>
+      <rect class="bar" x="236.3"  y="0" width="23.5"  height="9" fill="#41b883"/>
+      <rect class="bar" x="259.8"  y="0" width="14.7"  height="9" fill="#3572A5"/>
+      <rect class="bar" x="274.5"  y="0" width="11.1"  height="9" fill="#dea584"/>
+      <rect class="bar" x="285.6"  y="0" width="4.4"   height="9" fill="#89e051"/>
+    </g>
+  </g>
+
+  <g transform="translate(25, 78)">
+    <g class="row d1" transform="translate(0, 0)">
+      <circle cx="5" cy="5" r="5" fill="#00ADD8"/>
+      <text x="16" y="9" class="lang">Go  70.3%</text>
+    </g>
+    <g class="row d2" transform="translate(150, 0)">
+      <circle cx="5" cy="5" r="5" fill="#3178c6"/>
+      <text x="16" y="9" class="lang">TypeScript  11.2%</text>
+    </g>
+    <g class="row d3" transform="translate(0, 24)">
+      <circle cx="5" cy="5" r="5" fill="#41b883"/>
+      <text x="16" y="9" class="lang">Vue  8.1%</text>
+    </g>
+    <g class="row d4" transform="translate(150, 24)">
+      <circle cx="5" cy="5" r="5" fill="#3572A5"/>
+      <text x="16" y="9" class="lang">Python  5.1%</text>
+    </g>
+    <g class="row d5" transform="translate(0, 48)">
+      <circle cx="5" cy="5" r="5" fill="#dea584"/>
+      <text x="16" y="9" class="lang">Rust  3.8%</text>
+    </g>
+    <g class="row d6" transform="translate(150, 48)">
+      <circle cx="5" cy="5" r="5" fill="#89e051"/>
+      <text x="16" y="9" class="lang">Shell  1.5%</text>
+    </g>
+  </g>
+</svg>

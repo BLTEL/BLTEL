@@ -12,12 +12,12 @@
 
 <br /><br />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=BLTEL&show_icons=true&hide_border=true&theme=transparent&title_color=bd5b3c&icon_color=e07a5f&hide=issues" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=BLTEL&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=bd5b3c" alt="langs" />
+<img height="195" src="./assets/stats.svg" alt="stats" />
+<img height="195" src="./assets/langs.svg" alt="langs" />
 
-<br /><br />
+<br />
 
-<img src="https://streak-stats.demolab.com?user=BLTEL&hide_border=true&background=transparent&ring=BD5B3C&fire=E07A5F&currStreakLabel=BD5B3C&sideLabels=808080&dates=808080" alt="streak" />
+<img height="195" src="./assets/streak.svg" alt="streak" />
 
 </div>
 
