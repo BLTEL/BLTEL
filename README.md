@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bd5b3c,100:e07a5f&height=200&section=header&text=%E6%B2%90%E7%A7%8B%E9%A3%8E&fontSize=72&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bd5b3c,100:e07a5f&height=200&section=header&text=BLTEL&fontSize=90&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" />
 
 <div align="center">
 

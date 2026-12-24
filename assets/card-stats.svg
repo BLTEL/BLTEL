@@ -15,7 +15,7 @@
     .ring { stroke-dasharray: 251; animation: grow 1.4s both ease-in-out }
   </style>
 
-  <text x="25" y="32" class="title">沐秋风's GitHub Stats</text>
+  <text x="25" y="32" class="title">BLTEL's GitHub Stats</text>
 
   <g class="fx r1">
     <path class="ic" d="M32 55.2 L33.9 59.1 L38.2 59.7 L35.1 62.7 L35.8 67 L32 65 L28.2 67 L28.9 62.7 L25.8 59.7 L30.1 59.1 Z"/>
