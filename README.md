@@ -6,7 +6,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=BLTEL&color=bd5b3c&style=flat-square&label=PROFILE+VIEWS" alt="views" />
 <img src="https://img.shields.io/badge/Built%20with-Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="claude" />
-<img src="https://img.shields.io/badge/Opus%205.5-1F1E1D?style=flat-square&logo=claude&logoColor=D97757" alt="opus" />
+<img src="https://img.shields.io/badge/Opus%205.6-1F1E1D?style=flat-square&logo=claude&logoColor=D97757" alt="opus" />
 
 <br /><br />
 
